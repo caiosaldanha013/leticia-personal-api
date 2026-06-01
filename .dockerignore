@@ -1,0 +1,5 @@
+.git
+.env*
+frontend-pages-deploy
+backend-render-deploy
+*.log
